@@ -1,4 +1,4 @@
-# EjercicioIntentPMDM
+## EjercicioIntentPMDM
 
 - Partiendo del proyecto Intent, creo una rama nueva llamada *reenviodeinformacion . En ella se modifican las clases MainActivityFragment* y *SecondActivity*. También se cambian los layouts *fragment_main.xml* y *fragment_second.xml*, añadiendo un TextView en el primero y un Button y EditText al segundo con los que se realizará el intercambio de información.
 
